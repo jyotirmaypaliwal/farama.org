@@ -85,3 +85,13 @@
   outline: 2px solid #202122;
   outline-offset: 3px;
 }
+
+/* Documentation notices span the whole page above the shared header. */
+#farama-december-fundraiser.farama-fundraiser--docs {
+  width: 100%;
+  margin: 0;
+}
+
+#farama-december-fundraiser.farama-fundraiser--docs .farama-fundraiser__copy {
+  min-width: 0;
+}
